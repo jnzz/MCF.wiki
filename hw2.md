@@ -14,4 +14,4 @@
 |Ставки|supporting|Ставки|
 
 ## Bounded context
-![](https://github.com/jnzz/MCF/blob/main/2_Bounded_context.pdf)
+![](https://raw.githubusercontent.com/jnzz/MCF/main/2_Bounded_context.svg)
