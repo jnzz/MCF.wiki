@@ -15,3 +15,7 @@
 
 ## Bounded context
 ![](https://raw.githubusercontent.com/jnzz/MCF/main/2_Bounded_context.svg)
+
+## Важные характеристики для проекта
+
+## Итоговая модель
