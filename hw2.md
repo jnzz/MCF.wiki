@@ -12,3 +12,6 @@
 |Подбор исполнителей|core|??|
 |Хранение расходников|generic|Склад|
 |Ставки|supporting|Ставки|
+
+## Bounded context
+![](https://github.com/jnzz/MCF/blob/main/2_Bounded_context.pdf)
