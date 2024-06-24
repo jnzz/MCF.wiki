@@ -1,5 +1,8 @@
 # Домашка 2
 
+* [Event Storming](https://github.com/jnzz/MCF/blob/main/2_ES.pdf)
+* [Data Model](https://github.com/jnzz/MCF/blob/main/2_DM.pdf)
+
 ## Домены
 * Обработка заказов
 * Подбор исполнителей
