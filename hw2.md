@@ -26,3 +26,4 @@
 Каждый сервис — отдельный поддомен.
 
 ## Итоговая модель
+![](https://raw.githubusercontent.com/jnzz/MCF/main/2_Model.svg)
