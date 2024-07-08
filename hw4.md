@@ -1,6 +1,7 @@
 # Домашка 4
 ## Исходная система
-
+![image](https://raw.githubusercontent.com/jnzz/MCF/main/4_Model_2.svg)
+и расчёт instability сервисов
 ##
 ## План работ по распилу
 ### схема выбора
