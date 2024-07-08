@@ -2,7 +2,7 @@
 ## Исходная система
 ![image](https://raw.githubusercontent.com/jnzz/MCF/main/4_Model_2.svg)
 и расчёт instability сервисов
-##
+## какие сервисы и боундед-контексты в каком месте и каким образом будут меняться
 ## План работ по распилу
 ### схема выбора
 ![image](https://github.com/jnzz/MCF/assets/25382642/85d13d7b-f4d0-460a-abd4-e967ed47a1f8)
