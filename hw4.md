@@ -13,4 +13,5 @@
 ### когда есть свободные люди и ресурсы, а опыта и (или) инфраструктуры нет
 
 ## alley cat
-![image](https://github.com/jnzz/MCF/assets/25382642/317cac94-b6f9-4da6-974f-2a868c868e46)
+![3b0a36a77cc4ae432b44616c0bddce0a](https://github.com/jnzz/MCF/assets/25382642/db8964a2-59ac-4bda-b9d3-476a5b19a0cd)
+
